@@ -1,0 +1,119 @@
+[
+  {
+    "title": "pangong Lake",
+    "city": "Leh Ladakh",
+    "address": "Jammu and Kashmir",
+    "distance": 300,
+    "price": 10000,
+    "maxGroupSize": 10,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img01.jpg",
+    "featured": true
+  },
+  {
+    "title": "Hawa Mahal, Jaipur",
+    "city": "Jaipur",
+    "address": "Jaipur,Rajasthan",
+    "distance": 400,
+    "price": 99,
+    "maxGroupSize": 8,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img02.jpg",
+    "featured": true
+  },
+  {
+    "title": "Gulmarg",
+    "city": "Baramula, Jammu and Kashmir",
+    "address": "Baramula, Jammu and Kashmir",
+    "distance": 500,
+    "price": 99,
+    "maxGroupSize": 8,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img03.jpg",
+    "featured": true
+  },
+  {
+    "title": "Red Fort, Delhi",
+    "city": "Delhi",
+    "address": "Delhi",
+    "distance": 500,
+    "price": 99,
+    "maxGroupSize": 8,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img04.jpg",
+    "featured": true
+  },
+  {
+    "title": "Taj Mahal, Agra",
+    "city": "Agra",
+    "address": "Agra",
+    "distance": 500,
+    "price": 99,
+    "maxGroupSize": 8,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img05.jpg",
+    "featured": true
+  },
+  {
+    "title": "Golden Temple, Punjab",
+    "city": "Amritsar",
+    "address": "Amritsar, Punjab",
+    "distance": 500,
+    "price": 99,
+    "maxGroupSize": 8,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img06.jpg",
+    "featured": true
+  },
+  {
+    "title": "Backwaters,Kerla",
+    "city": "Kochi",
+    "address": "Kochi, Kerla",
+    "distance": 500,
+    "price": 99,
+    "maxGroupSize": 8,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img07.jpg",
+    "featured": true
+  },
+  {
+    "title": "Dawki River, Meghalaya",
+    "city": "Shillong",
+    "address": "Shillong, Meghalaya",
+    "distance": 100,
+    "price": 99,
+    "maxGroupSize": 5,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img08.jpg",
+    "featured": false
+  },
+  {
+    "title": "Candolim Beach, Goa",
+    "city": "Candolim",
+    "address": "Candolim, Goa",
+    "distance": 500,
+    "price": 99,
+    "maxGroupSize": 8,
+    "desc": "this is the description",
+    "reviews": [],
+
+    "photo": "/tour-images/tour-img09.jpg",
+    "featured": false
+  }
+]
